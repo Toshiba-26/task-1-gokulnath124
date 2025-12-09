@@ -1,0 +1,8 @@
+1.Create a directory named SECE in the home directory
+mkdir ~/SECE
+2.Create a file demo.txt inside SECE
+touch ~/SECE/demo.txt
+3.Give execute permission to demo.txt
+chmod +x ~/SECE/demo.txt
+4.Compile the sample code
+javac Sample.java
